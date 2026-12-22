@@ -269,3 +269,19 @@ qwen-tts: D:\MyModels\Qwen
 | **Controller** | HTTP endpoint handler |
 | **Persistence** | Database/storage concerns |
 | **Projection** | Optimized read model for specific queries |
+
+
+## Contributing
+Read the contribution guide before submitting changes.
+Avoid duplicate issues by searching first.
+## Support
+- Bugs: https://github.com/Lennfordery/ComfyUI-Qwen-TTS/issues
+- Ideas & general chat: https://github.com/Lennfordery/ComfyUI-Qwen-TTS/discussions
+## Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Lennfordery/ComfyUI-Qwen-TTS&type=Date)](https://star-history.com/#Lennfordery/ComfyUI-Qwen-TTS&Date)
+## Acknowledgements
+Thanks to contributors and upstream open-source communities.
+## Disclaimer
+This software is for research use. Users are responsible for legal compliance.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
