@@ -285,3 +285,21 @@ Thanks to contributors and upstream open-source communities.
 This software is for research use. Users are responsible for legal compliance.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Development Setup
+
+### IDE Setup (IntelliJ IDEA)
+1. Install: **Lombok**, **Spring Boot**, **Database Tools**
+2. Open as Maven/Gradle project
+3. Run config: `ComfyUI-Qwen-TTSApplication.main()` with VM options `-Dspring.profiles.active=dev`
+
+### VS Code
+- Extensions: Language Support for Java, Spring Boot Extension Pack, Lombok
+- Debug launch config in `.vscode/launch.json`
+
+### Git Hooks
+We use [pre-commit](https://pre-commit.com/) for linting.
+```bash
+pre-commit install
+```
