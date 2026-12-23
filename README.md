@@ -285,3 +285,10 @@ Thanks to contributors and upstream open-source communities.
 This software is for research use. Users are responsible for legal compliance.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
